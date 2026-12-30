@@ -24,6 +24,11 @@ sudo apt install python3-gtts
  example short action ; turn on the lights , what time is it , lock the door . will be process directly and  produce an action directly.
  longer response.  what the current weather in  Toronto Canada. what are the top news stories of the day . what the capital city of France   . this will be sent to LLM  to be processed 
 
+ to create your own welcome.mpg  and sorry.mpg 
+ ```
+ gtts-cli "What can I do for you?" --output welcome.mpg
+ ```
+
  # Gemibot Voice Bridge (`gemibot-voice`)
 
 A lightweight C++ voice and facial-recognition audio bridge for **Gemibot**. It listens for audio triggers from facial recognition software, plays greetings, records speech, transcribes via online or offline STT, matches local commands with fuzzy Levenshtein distance, and forwards longer prompts to Gemibot for sentence-by-sentence TTS playback.
@@ -146,7 +151,7 @@ reboot the router
 
 **`action.list`:**
 ```text
-date +"It is %I:%M %p" | gtts-cli --output /dev/shm/time.mp3 - && mpg123 -a plughw:1,0 -q /dev/shm/time.mp3
+date +"It is %I:%M %p" | gtts-cli - | mpg123 -
 /usr/local/bin/lights.sh on
 ssh root@192.168.1.1 reboot
 ```
