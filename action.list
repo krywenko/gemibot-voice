@@ -1,0 +1,4 @@
+/usr/local/bin/lights.sh on
+date +"It is %I:%M %p" | gtts-cli - | mpg123 -
+/usr/local/bin/door.sh unlock
+
