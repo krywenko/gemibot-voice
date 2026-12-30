@@ -17,7 +17,7 @@ sudo apt install python3-gtts
 ```
 
 
-```
+
  once you send  trigger audio. it  it starts recording  then sends it to TTS.  . then processes through levenshtein and compares it to ITEM.list. and process  to the corresponding line in the action.list.
  if it under a certain word count  it will ask you again. until it finds a match. 
  if over a certain word count then it sends it to your  LMM either local or online. so keep your action lines short and if you want a response from llm a longer response.  ie word count of  4 or 5 ..
